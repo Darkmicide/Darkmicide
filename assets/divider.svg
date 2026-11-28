@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="presentation">
+<defs><linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc" stop-opacity="0"/></linearGradient>
+<filter id="b"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<rect x="0" y="11" width="900" height="2" fill="url(#l)" opacity=".55"/>
+<path d="M450.0 3 L458.0 12 L450.0 21 L442.0 12 Z" fill="#0b1020" stroke="#818cf8" stroke-width="1.5"/>
+<circle r="5" cy="12" fill="#67e8f9" filter="url(#b)"><animate attributeName="cx" values="60;840;60" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/></circle>
+<circle r="2" cy="12" fill="#e0f2fe"><animate attributeName="cx" values="60;840;60" dur="9s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" keyTimes="0;.5;1"/></circle>
+</svg>
