@@ -1,6 +1,3 @@
-// Genera assets/top-langs.svg con los lenguajes de tus repos públicos.
-// Uso en Actions: GH_TOKEN y OWNER vienen del workflow.
-// Uso local de prueba: node scripts/top-langs.mjs --from-json datos.json
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const OUT = new URL('../assets/top-langs.svg', import.meta.url);
@@ -56,7 +53,7 @@ function render(totals) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Lenguajes más usados">
 <defs><linearGradient id="bd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity=".55"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".55"/></linearGradient>
 <clipPath id="r"><rect x="${PAD}" y="${BAR_Y}" width="${BAR_W}" height="${BAR_H}" rx="8"/></clipPath></defs>
-<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="#080c18" stroke="url(#bd)"/>
+<rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="#0b0c07" stroke="url(#bd)"/>
 <text x="${PAD}" y="44" font-family="${MONO}" font-size="20" fill="#22d3ee">// most used languages</text>
 <text x="${PAD}" y="64" font-family="${MONO}" font-size="13" fill="#64748b">public repositories · by bytes of code</text>
 <g clip-path="url(#r)">${bar}</g>
